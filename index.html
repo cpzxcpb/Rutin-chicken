@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>芦丁鸡成长日记</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function() {
+            var theme = localStorage.getItem('theme');
+            if (theme) document.documentElement.dataset.theme = theme;
+        })();
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="site-title">芦丁鸡成长日记</a>
+            <nav class="site-nav">
+                <a href="/" aria-current="page">首页</a>
+                <a href="/about.html">关于</a>
+                <button id="theme-toggle" aria-label="切换主题">☀️</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="font-size:1.8rem;margin-bottom:0.25rem;">芦丁鸡成长日记</h1>
+            <p class="blog-subtitle">从一颗受精蛋开始，记录七只芦丁鸡的成长故事 —— 孵化、育雏、下蛋，有惊喜也有麻烦。</p>
+
+            <ul class="post-list">
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/preparation.html"><img src="images/preparation.svg" alt="知识准备"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 1 天</div>
+                        <h2 class="post-title"><a href="posts/preparation.html">初识芦丁鸡：前期知识准备</a></h2>
+                        <p class="post-excerpt">在决定养芦丁鸡之前，做了大量功课。了解品种特性、饲养难度、孵化要点，以及需要准备哪些设备。</p>
+                        <div class="post-tags"><span class="tag">知识准备</span><span class="tag">新手</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/equipment.html"><img src="images/real-incubator.jpg" alt="采购设备"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 7 天</div>
+                        <h2 class="post-title"><a href="posts/equipment.html">装备就绪：采购孵化器与受精蛋</a></h2>
+                        <p class="post-excerpt">精挑细选孵化器，对比了水床式与自动孵化器，最终下单了 12 颗芦丁鸡受精蛋，忐忑等待到货。</p>
+                        <div class="post-tags"><span class="tag">采购</span><span class="tag">孵化器</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/incubation.html"><img src="images/incubation.svg" alt="孵化"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 10 天</div>
+                        <h2 class="post-title"><a href="posts/incubation.html">孵化的日子：入蛋到照蛋</a></h2>
+                        <p class="post-excerpt">受精蛋入孵，每天翻蛋三次，控制温湿度。第七天照蛋看到血丝的那一刻，心里的大石头终于落地。</p>
+                        <div class="post-tags"><span class="tag">孵化</span><span class="tag">照蛋</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/brooder.html"><img src="images/brooder.svg" alt="育雏箱"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 24 天</div>
+                        <h2 class="post-title"><a href="posts/brooder.html">手工打造恒温育雏箱</a></h2>
+                        <p class="post-excerpt">趁孵化等待期，用纸箱、加热灯、温控器 DIY 了一个恒温育雏箱，给即将出壳的小鸡一个温暖的家。</p>
+                        <div class="post-tags"><span class="tag">DIY</span><span class="tag">育雏箱</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/hatching.html"><img src="images/hatching.svg" alt="出壳"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 28 天</div>
+                        <h2 class="post-title"><a href="posts/hatching.html">破壳而出：七只小生命陆续到来</a></h2>
+                        <p class="post-excerpt">孵化期第十七天，第一只小鸡开始啄壳。接下来 24 小时内，七只小芦丁鸡全部顺利出壳，见证生命的奇迹。</p>
+                        <div class="post-tags"><span class="tag">出壳</span><span class="tag">感动</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/care.html"><img src="images/care.svg" alt="小鸡成长"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 30-60 天</div>
+                        <h2 class="post-title"><a href="posts/care.html">精心照顾：小鸡成长日记</a></h2>
+                        <p class="post-excerpt">从保温箱到逐渐降温适应室温，从小米碎到饲料过渡，每天清理、喂食、观察，看着它们一天天长大。</p>
+                        <div class="post-tags"><span class="tag">成长</span><span class="tag">日常</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/first-egg.html"><img src="images/first-egg.svg" alt="第一个蛋"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 70 天</div>
+                        <h2 class="post-title"><a href="posts/first-egg.html">第七十天的惊喜：发现第一个芦丁鸡蛋</a></h2>
+                        <p class="post-excerpt">早上照例去喂食，在角落里发现了一枚小小的蛋——只有拇指大小！第 70 天的惊喜，太值了！</p>
+                        <div class="post-tags"><span class="tag">惊喜</span><span class="tag">第一个蛋</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/fight.html"><img src="images/real-chicken.jpg" alt="公鸡打架"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 85 天</div>
+                        <h2 class="post-title"><a href="posts/fight.html">公鸡打架事件：流血与隔离</a></h2>
+                        <p class="post-excerpt">三只公鸡开始争地盘，打得头破血流。被迫隔离处理，给它们各自安排独立空间，总算平息了纷争。</p>
+                        <div class="post-tags"><span class="tag">麻烦</span><span class="tag">隔离</span></div>
+                    </div>
+                </li>
+                <li class="post-item">
+                    <div class="post-thumb">
+                        <a href="posts/harvest.html"><img src="images/real-quail-eggs.jpg" alt="丰收"></a>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-date">第 100 天</div>
+                        <h2 class="post-title"><a href="posts/harvest.html">丰收的喜悦：每天两三个蛋</a></h2>
+                        <p class="post-excerpt">进入稳定产蛋期，每天能捡到两三个小小的芦丁鸡蛋。煎蛋、蒸蛋，自己养的蛋格外香。</p>
+                        <div class="post-tags"><span class="tag">收获</span><span class="tag">日常</span></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            &copy; <span id="year">2026</span> 芦丁鸡成长日记
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文章标题 - 芦丁鸡成长日记</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script>
+        (function() {
+            var theme = localStorage.getItem('theme');
+            if (theme) document.documentElement.dataset.theme = theme;
+        })();
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="../index.html" class="site-title">芦丁鸡成长日记</a>
+            <nav class="site-nav">
+                <a href="../index.html">首页</a>
+                <a href="../about.html">关于</a>
+                <button id="theme-toggle" aria-label="切换主题">☀️</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <article>
+                <h1>文章标题</h1>
+                <div class="post-meta">
+                    <time datetime="2026-05-12">第 X 天</time>
+                    <span class="reading-time"></span>
+                </div>
+
+                <img src="../images/your-image.svg" alt="配图说明" class="featured-image">
+
+                <p>在此处开始撰写文章内容...</p>
+
+                <h2>章节标题</h2>
+                <p>正文内容。</p>
+
+                <blockquote>
+                    引用示例。
+                </blockquote>
+            </article>
+
+            <a href="../index.html" class="back-link">&larr; 返回首页</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            &copy; <span id="year">2026</span> 芦丁鸡成长日记
+        </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+</body>
+</html>
