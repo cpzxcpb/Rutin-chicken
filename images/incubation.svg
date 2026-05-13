@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" rx="16" fill="#fef3c7"/>
+  <g transform="translate(400,200)">
+    <ellipse cx="0" cy="0" rx="60" ry="80" fill="#fff" stroke="#d97706" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="45" ry="60" fill="#fef3c7"/>
+    <ellipse cx="0" cy="0" rx="30" ry="40" fill="#fbbf24" opacity="0.3"/>
+    <ellipse cx="0" cy="0" rx="15" ry="20" fill="#f59e0b" opacity="0.5"/>
+    <circle cx="0" cy="0" r="8" fill="#d97706" opacity="0.6"/>
+    <line x1="-60" y1="-80" x2="-90" y2="-120" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <line x1="60" y1="-80" x2="90" y2="-120" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-90" y1="-30" x2="-130" y2="-40" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <line x1="90" y1="-30" x2="130" y2="-40" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-80" y1="40" x2="-120" y2="60" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <line x1="80" y1="40" x2="120" y2="60" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-15,-10 Q0,-30 15,-10" stroke="#d97706" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M-15,5 Q0,-15 15,5" stroke="#d97706" stroke-width="1.5" fill="none" opacity="0.4"/>
+    <text x="0" y="140" text-anchor="middle" fill="#92400e" font-size="18" font-family="system-ui">孵化过程：入蛋到照蛋</text>
+  </g>
+</svg>

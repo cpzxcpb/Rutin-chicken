@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" rx="16" fill="#fef3c7"/>
+  <g transform="translate(400,200)">
+    <rect x="-120" y="-60" width="240" height="120" rx="8" fill="#f5f0e8" stroke="#d97706" stroke-width="2"/>
+    <rect x="-120" y="-60" width="240" height="15" rx="4" fill="#e8dccc"/>
+    <path d="M0,-120 L-30,-60 L30,-60 Z" fill="#d97706"/>
+    <rect x="-8" y="-130" width="16" height="20" rx="3" fill="#92400e"/>
+    <ellipse cx="0" cy="-120" rx="20" ry="8" fill="#fbbf24" opacity="0.6"/>
+    <line x1="-40" y1="-100" x2="-40" y2="-60" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="-100" x2="0" y2="-60" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
+    <line x1="40" y1="-100" x2="40" y2="-60" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
+    <circle cx="-30" cy="10" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <circle cx="30" cy="10" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <circle cx="0" cy="25" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="0" y="105" text-anchor="middle" fill="#92400e" font-size="18" font-family="system-ui">手工打造恒温育雏箱</text>
+  </g>
+</svg>

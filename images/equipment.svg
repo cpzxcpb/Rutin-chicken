@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" rx="16" fill="#fef3c7"/>
+  <g transform="translate(400,200)">
+    <rect x="-140" y="-90" width="280" height="180" rx="12" fill="#fff" stroke="#d97706" stroke-width="2"/>
+    <rect x="-130" y="-80" width="260" height="15" rx="4" fill="#f5f0e8"/>
+    <rect x="40" y="-75" width="60" height="25" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="50" y="-58" text-anchor="middle" fill="#92400e" font-size="10" font-family="system-ui">37.8°C</text>
+    <ellipse cx="-40" cy="20" rx="20" ry="25" fill="#fef3c7" stroke="#e8dccc" stroke-width="1.5"/>
+    <ellipse cx="-40" cy="20" rx="12" ry="16" fill="#f5f0e8"/>
+    <ellipse cx="20" cy="20" rx="20" ry="25" fill="#fef3c7" stroke="#e8dccc" stroke-width="1.5"/>
+    <ellipse cx="20" cy="20" rx="12" ry="16" fill="#f5f0e8"/>
+    <ellipse cx="80" cy="20" rx="20" ry="25" fill="#fef3c7" stroke="#e8dccc" stroke-width="1.5"/>
+    <ellipse cx="80" cy="20" rx="12" ry="16" fill="#f5f0e8"/>
+    <rect x="-40" y="60" width="120" height="20" rx="4" fill="#f5f0e8" stroke="#e8dccc" stroke-width="1"/>
+    <text x="0" y="140" text-anchor="middle" fill="#92400e" font-size="18" font-family="system-ui">采购孵化器与受精蛋</text>
+  </g>
+</svg>
